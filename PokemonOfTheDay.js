@@ -384,7 +384,7 @@ class WidgetDataCache {
 // Access the local Widget Data Cache
 // 
   constructor() {
-    this.fm = FileManager.iCloud()
+    this.fm = FileManager.local()
     this.widgetDirectory = this.getWidgetDirectory()
   }
 
